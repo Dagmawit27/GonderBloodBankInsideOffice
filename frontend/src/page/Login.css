@@ -1,0 +1,157 @@
+#loginPage{
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.34),rgba(0, 0, 0, 0.34)),url('/bg.webp');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.login-container{
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 0rem 4.5rem 3rem 4.5rem;
+  border-radius: 2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin: auto;
+  width: 50%;
+  max-width: 420px;
+}
+.login-container .login-form{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.login-container .login-form::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 5px;
+  background: linear-gradient(90deg, #c31432 0%, #e94057 100%);
+  border-radius: 0 0 10px 10px;
+}
+
+.login-container .login-form .login-titles{
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+.login-container .login-form .login-titles .login-title{
+  text-align: center;
+  color: #2d3748;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  letter-spacing: -0.5px;
+}
+
+.login-container .login-form .login-titles .login-title::after {
+  content: 'Blood Bank Management';
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  color: #718096;
+  margin-top: 8px;
+  letter-spacing: 0.5px;
+}
+
+/*  LOGIN FORM */
+
+.login-container .login-form .login-form-container{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.login-container .login-form .login-form-container .login-formGroup{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.login-container .login-form .login-form-container .login-formGroup input{
+  width: 100%;
+  padding: 16px 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 15px;
+  color: #2d3748;
+  transition: all 0.3s ease;
+  background: #f7fafc;
+  outline: none;
+}
+
+.login-container .login-form .login-form-container .login-formGroup input::placeholder {
+  color: #a0aec0;
+}
+
+.login-container .login-form .login-form-container .login-formGroup input:focus {
+  border-color: #e94057;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(233, 64, 87, 0.1);
+  transform: translateY(-2px);
+}
+
+.login-container .login-form .login-form-container .login-formGroup input:hover {
+  border-color: #cbd5e0;
+}
+.login-container .login-form .login-form-container .login-button{
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #c31432 0%, #e94057 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(233, 64, 87, 0.3);
+}
+
+.login-container .login-form .login-form-container .login-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(233, 64, 87, 0.4);
+}
+
+.login-container .login-form .login-form-container .login-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 10px rgba(233, 64, 87, 0.3);
+}
+
+.login-container .login-form .login-titles p {
+  text-align: center;
+  color: #e53e3e;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-top: -1rem;
+  animation: shake 0.3s ease;
+  height: 1rem;
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+@media (max-width: 768px) {
+  .login-container {
+    width: 90%;
+    padding: 2rem;
+  }
+}

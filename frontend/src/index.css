@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+:root {
+  --s-bg: #ffffff;
+  --pr-bg: #ffffff;
+  --pr-ink: #0b1b2b;
+  --pr-ink-2: #1f2d3d;
+  --pr-muted: #5b6b7c;
+  --pr-line: #e6ebf0;
+  --pr-soft: #f6f8fa;
+  --pr-accent: #b91c1c;
+  --pr-accent-2: #e11d2e;
+  --pr-tint: #fdf2f3;
+  --pr-gold: #b8860b;
+  --s-surface: #f7f9fc;
+  --s-navy: #0b1b2b;
+  --s-navy-2: #14243a;
+  --s-muted: #5b6b7c;
+  --s-line: #eef1f4;
+  --s-red: #e11d2e;
+  --s-red-dark: #b91626;
+  --s-red-soft: #fff3f4;
+  --s-gold: #c9a227;
+  --s-shadow: 0 10px 30px rgba(11, 27, 43, 0.07);
+  --s-shadow-lg: 0 20px 50px rgba(11, 27, 43, 0.12);
+  --s-radius: 14px;
+  --s-serif: Georgia, "Times New Roman", "Cambria", serif;
+  --s-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body{
+  margin: 0;
+  padding: 0;
+}
